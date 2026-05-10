@@ -1,6 +1,6 @@
 ## Hi there 👋 (I like this template)
 
-**I’m a programming student** @ 42 Lisbon School. I've been an English teacher in the past and I’m interested in the impact of tech in society. I like how LLMs have completely transformed the way we work and live in just a couple of years.
+**I’m Leonan, a programming student** @ 42 Lisbon School. I've been an English teacher in the past and I’m interested in the impact of tech in society. I like how LLMs have completely transformed the way we work and live in just a couple of years.
 
 Although I am a looking for a junior position, **in the future I intend to start a company or lead a team that is innovation / ai oriented**, even though the course I’m taking is very technical, I see myself working with agentic AI pipelines, such as the projects available in which we manage task prioritization for the LLM agent, resource management, attention, goal setting, etc. I believe this is the future of tech work.
 
